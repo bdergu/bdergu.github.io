@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://bdergu.github.io/bdergu/sitemap.txt
